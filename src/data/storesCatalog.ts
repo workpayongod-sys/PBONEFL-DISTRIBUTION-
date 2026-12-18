@@ -1,0 +1,205 @@
+export type StoreCategory =
+  | 'Major DSPs'
+  | 'Africa'
+  | 'Social & Content ID'
+  | 'DJ & Fitness'
+  | 'Regional & Partner Stores';
+
+export interface StoreCatalogItem {
+  name: string;
+  category: StoreCategory;
+  region?: string;
+}
+
+export const STORE_CATEGORIES: StoreCategory[] = [
+  'Major DSPs',
+  'Africa',
+  'Social & Content ID',
+  'DJ & Fitness',
+  'Regional & Partner Stores',
+];
+
+export const STORE_CATALOG: StoreCatalogItem[] = [
+  // 1. Major & Global DSPs (24)
+  { name: 'Spotify', category: 'Major DSPs', region: 'Global' },
+  { name: 'Apple Music', category: 'Major DSPs', region: 'Global' },
+  { name: 'iTunes Store', category: 'Major DSPs', region: 'Global' },
+  { name: 'Amazon Music', category: 'Major DSPs', region: 'Global' },
+  { name: 'Amazon Music Unlimited', category: 'Major DSPs', region: 'Global' },
+  { name: 'YouTube Music', category: 'Major DSPs', region: 'Global' },
+  { name: 'Deezer', category: 'Major DSPs', region: 'Global' },
+  { name: 'TIDAL', category: 'Major DSPs', region: 'Global' },
+  { name: 'Pandora', category: 'Major DSPs', region: 'US' },
+  { name: 'SoundCloud', category: 'Major DSPs', region: 'Global' },
+  { name: 'Anghami', category: 'Major DSPs', region: 'Global / MENA' },
+  { name: 'Qobuz', category: 'Major DSPs', region: 'Global Hi-Res' },
+  { name: 'Napster', category: 'Major DSPs', region: 'Global' },
+  { name: 'iHeartRadio', category: 'Major DSPs', region: 'US / Global' },
+  { name: 'KKBOX', category: 'Major DSPs', region: 'APAC' },
+  { name: 'LINE MUSIC', category: 'Major DSPs', region: 'Japan / Thailand' },
+  { name: 'TuneIn', category: 'Major DSPs', region: 'Global' },
+  { name: 'Mixcloud', category: 'Major DSPs', region: 'Global' },
+  { name: '7digital', category: 'Major DSPs', region: 'Global' },
+  { name: 'Shazam', category: 'Major DSPs', region: 'Global' },
+  { name: 'Audius', category: 'Major DSPs', region: 'Global' },
+  { name: 'MediaNet', category: 'Major DSPs', region: 'Global' },
+  { name: 'SiriusXM Streaming', category: 'Major DSPs', region: 'North America' },
+  { name: 'LiveOne (Slacker)', category: 'Major DSPs', region: 'North America' },
+
+  // 2. Africa & Emerging Markets (22)
+  { name: 'Boomplay', category: 'Africa', region: 'Pan-Africa' },
+  { name: 'Audiomack', category: 'Africa', region: 'Africa & Global' },
+  { name: 'Mdundo', category: 'Africa', region: 'East & West Africa' },
+  { name: 'UduX', category: 'Africa', region: 'Nigeria / West Africa' },
+  { name: 'MTN MusicTime', category: 'Africa', region: 'Pan-Africa' },
+  { name: 'Vodacom MyMuze', category: 'Africa', region: 'South Africa' },
+  { name: 'Airtel Africa Music', category: 'Africa', region: 'Pan-Africa' },
+  { name: 'Glo CallerTunes', category: 'Africa', region: 'Nigeria / Ghana' },
+  { name: 'Safaricom Songa', category: 'Africa', region: 'Kenya' },
+  { name: 'AfroCharts', category: 'Africa', region: 'Pan-Africa' },
+  { name: 'Simfy Africa', category: 'Africa', region: 'Southern Africa' },
+  { name: 'Trace+ Audio', category: 'Africa', region: 'Africa & Diaspora' },
+  { name: 'Freeme Digital', category: 'Africa', region: 'West Africa' },
+  { name: 'JOOX South Africa', category: 'Africa', region: 'South Africa' },
+  { name: '9mobile Play', category: 'Africa', region: 'Nigeria' },
+  { name: 'Orange Pulse Music', category: 'Africa', region: 'Francophone Africa' },
+  { name: 'Tigo Music Africa', category: 'Africa', region: 'Tanzania / Ghana' },
+  { name: 'MTN CallerTunez', category: 'Africa', region: 'Pan-Africa' },
+  { name: 'NaijaMusic Vault', category: 'Africa', region: 'Nigeria' },
+  { name: 'BongoFlava Hub', category: 'Africa', region: 'East Africa' },
+  { name: 'Amapiano Direct', category: 'Africa', region: 'Southern Africa' },
+  { name: 'Zikii Audio', category: 'Africa', region: 'Pan-Africa' },
+
+  // 3. Social, Video & Content ID (22)
+  { name: 'TikTok', category: 'Social & Content ID', region: 'Global' },
+  { name: 'CapCut', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Instagram Reels & Stories', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Facebook Music', category: 'Social & Content ID', region: 'Global' },
+  { name: 'YouTube Content ID', category: 'Social & Content ID', region: 'Global' },
+  { name: 'YouTube Shorts Audio', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Snapchat Sounds', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Triller', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Twitch Soundtrack', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Meta Sound Collection', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Likee', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Kwai', category: 'Social & Content ID', region: 'LATAM / Global' },
+  { name: 'ShareChat Audio', category: 'Social & Content ID', region: 'India' },
+  { name: 'Moj', category: 'Social & Content ID', region: 'India' },
+  { name: 'Josh Short Video', category: 'Social & Content ID', region: 'India' },
+  { name: 'Rizzle', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Vimeo Music Store', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Douyin', category: 'Social & Content ID', region: 'China' },
+  { name: 'Kuaishou Audio', category: 'Social & Content ID', region: 'China' },
+  { name: 'Bilibili Music', category: 'Social & Content ID', region: 'China' },
+  { name: 'Canva Audio Library', category: 'Social & Content ID', region: 'Global' },
+  { name: 'Audible Magic Rights', category: 'Social & Content ID', region: 'Global' },
+
+  // 4. DJ, Fitness, Gaming & In-Store (22)
+  { name: 'Beatport', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Beatport Streaming', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Beatsource', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Traxsource', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Juno Download', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Peloton', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Soundtrack Your Brand', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'TouchTunes', category: 'DJ & Fitness', region: 'North America / EU' },
+  { name: 'AMI Entertainment', category: 'DJ & Fitness', region: 'US / UK' },
+  { name: 'Rockbot', category: 'DJ & Fitness', region: 'US / Global' },
+  { name: 'Mood Media', category: 'DJ & Fitness', region: 'Global Retail' },
+  { name: 'Cloud Cover Music', category: 'DJ & Fitness', region: 'North America' },
+  { name: 'PlayNetwork', category: 'DJ & Fitness', region: 'Global Retail' },
+  { name: 'FitRadio', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Les Mills Audio', category: 'DJ & Fitness', region: 'Global' },
+  { name: 'Roblox Music Partner', category: 'DJ & Fitness', region: 'Global Gaming' },
+  { name: 'Pretzel Rocks', category: 'DJ & Fitness', region: 'Gaming / Streamers' },
+  { name: 'BPM Supreme Partner', category: 'DJ & Fitness', region: 'Global DJ' },
+  { name: 'DJcity Partner Feed', category: 'DJ & Fitness', region: 'Global DJ' },
+  { name: 'Serato Stream Catalog', category: 'DJ & Fitness', region: 'Global DJ' },
+  { name: 'VirtualDJ Cloud', category: 'DJ & Fitness', region: 'Global DJ' },
+  { name: 'Feed.fm Fitness', category: 'DJ & Fitness', region: 'Global Fitness' },
+
+  // 5. Asia, MENA & Global Partner Network (70 -> total 160 stores)
+  // China & East Asia
+  { name: 'QQ Music', category: 'Regional & Partner Stores', region: 'China' },
+  { name: 'Kugou Music', category: 'Regional & Partner Stores', region: 'China' },
+  { name: 'Kuwo Music', category: 'Regional & Partner Stores', region: 'China' },
+  { name: 'NetEase Cloud Music', category: 'Regional & Partner Stores', region: 'China' },
+  { name: 'WeSing (Tencent)', category: 'Regional & Partner Stores', region: 'China / APAC' },
+  { name: 'AWA', category: 'Regional & Partner Stores', region: 'Japan' },
+  { name: 'Rakuten Music', category: 'Regional & Partner Stores', region: 'Japan' },
+  { name: 'Recochoku', category: 'Regional & Partner Stores', region: 'Japan' },
+  { name: 'Mora (Sony)', category: 'Regional & Partner Stores', region: 'Japan Hi-Res' },
+  { name: 'dHits (NTT Docomo)', category: 'Regional & Partner Stores', region: 'Japan' },
+  { name: 'Utapass (KDDI)', category: 'Regional & Partner Stores', region: 'Japan' },
+  { name: 'Music.jp', category: 'Regional & Partner Stores', region: 'Japan' },
+  { name: 'Melon', category: 'Regional & Partner Stores', region: 'South Korea' },
+  { name: 'Genie Music', category: 'Regional & Partner Stores', region: 'South Korea' },
+  { name: 'Bugs!', category: 'Regional & Partner Stores', region: 'South Korea' },
+  { name: 'FLO', category: 'Regional & Partner Stores', region: 'South Korea' },
+  { name: 'VIBE (Naver)', category: 'Regional & Partner Stores', region: 'South Korea' },
+  { name: 'MyMusic Taiwan', category: 'Regional & Partner Stores', region: 'Taiwan' },
+  { name: 'friDay Music', category: 'Regional & Partner Stores', region: 'Taiwan' },
+  { name: 'MOOV', category: 'Regional & Partner Stores', region: 'Hong Kong' },
+  { name: 'Soliton', category: 'Regional & Partner Stores', region: 'Hong Kong' },
+
+  // South & Southeast Asia
+  { name: 'JioSaavn', category: 'Regional & Partner Stores', region: 'India & Global' },
+  { name: 'Gaana', category: 'Regional & Partner Stores', region: 'India' },
+  { name: 'Wynk Music', category: 'Regional & Partner Stores', region: 'India' },
+  { name: 'Hungama Music', category: 'Regional & Partner Stores', region: 'India' },
+  { name: 'Saregama Carvaan Feed', category: 'Regional & Partner Stores', region: 'India' },
+  { name: 'Zing MP3', category: 'Regional & Partner Stores', region: 'Vietnam' },
+  { name: 'NhacCuaTui', category: 'Regional & Partner Stores', region: 'Vietnam' },
+  { name: 'JOOX Asia', category: 'Regional & Partner Stores', region: 'Southeast Asia' },
+  { name: 'LangitMusik', category: 'Regional & Partner Stores', region: 'Indonesia' },
+  { name: 'Trebel Asia', category: 'Regional & Partner Stores', region: 'Indonesia / SEA' },
+
+  // CIS, Europe & Nordic Telecoms
+  { name: 'Yandex Music', category: 'Regional & Partner Stores', region: 'CIS' },
+  { name: 'VK Music', category: 'Regional & Partner Stores', region: 'CIS' },
+  { name: 'Zvuk', category: 'Regional & Partner Stores', region: 'CIS' },
+  { name: 'MTS Music', category: 'Regional & Partner Stores', region: 'CIS' },
+  { name: 'YouSee Musik', category: 'Regional & Partner Stores', region: 'Denmark' },
+  { name: 'TDC Play', category: 'Regional & Partner Stores', region: 'Nordics' },
+  { name: 'Telmore Musik', category: 'Regional & Partner Stores', region: 'Denmark' },
+  { name: 'TIMmusic', category: 'Regional & Partner Stores', region: 'Italy' },
+  { name: 'Orange Music France', category: 'Regional & Partner Stores', region: 'France' },
+  { name: 'Vodafone Music Europe', category: 'Regional & Partner Stores', region: 'Europe' },
+  { name: 'Fnac Jukebox', category: 'Regional & Partner Stores', region: 'France' },
+  { name: 'HighResAudio', category: 'Regional & Partner Stores', region: 'Europe Hi-Res' },
+  { name: 'Presto Music', category: 'Regional & Partner Stores', region: 'UK / Europe' },
+  { name: 'eClassical', category: 'Regional & Partner Stores', region: 'Europe' },
+
+  // Latin America & Caribbean
+  { name: 'Claro Música', category: 'Regional & Partner Stores', region: 'LATAM' },
+  { name: 'Trebel Music', category: 'Regional & Partner Stores', region: 'LATAM / US' },
+  { name: 'iMusica', category: 'Regional & Partner Stores', region: 'Brazil / LATAM' },
+  { name: 'Vivo Música', category: 'Regional & Partner Stores', region: 'Brazil' },
+  { name: 'TIM Music Brazil', category: 'Regional & Partner Stores', region: 'Brazil' },
+  { name: 'Sua Música', category: 'Regional & Partner Stores', region: 'Brazil' },
+  { name: 'Palco MP3', category: 'Regional & Partner Stores', region: 'Brazil' },
+  { name: 'Digicel D’Music', category: 'Regional & Partner Stores', region: 'Caribbean' },
+
+  // MENA & Middle East Telecom Partners
+  { name: 'Yala Music', category: 'Regional & Partner Stores', region: 'MENA' },
+  { name: 'Qanawat Audio', category: 'Regional & Partner Stores', region: 'MENA' },
+  { name: 'Rotana Streaming', category: 'Regional & Partner Stores', region: 'MENA' },
+  { name: 'Watary Digital', category: 'Regional & Partner Stores', region: 'MENA' },
+  { name: 'STC Music', category: 'Regional & Partner Stores', region: 'Saudi Arabia' },
+  { name: 'Etisalat eLife Music', category: 'Regional & Partner Stores', region: 'UAE' },
+  { name: 'Ooredoo Tunes', category: 'Regional & Partner Stores', region: 'MENA' },
+
+  // Karaoke, Discovery, In-Flight & Global Partner Network
+  { name: 'Smule', category: 'Regional & Partner Stores', region: 'Global Karaoke' },
+  { name: 'StarMaker', category: 'Regional & Partner Stores', region: 'Global Karaoke' },
+  { name: 'Jaxsta Credits Network', category: 'Regional & Partner Stores', region: 'Global Metadata' },
+  { name: 'Gracenote Recognition', category: 'Regional & Partner Stores', region: 'Automotive / Global' },
+  { name: 'Musixmatch Publisher Feed', category: 'Regional & Partner Stores', region: 'Global Lyrics' },
+  { name: 'LyricFind Global', category: 'Regional & Partner Stores', region: 'Global Lyrics' },
+  { name: 'Emirates ICE Entertainment', category: 'Regional & Partner Stores', region: 'In-Flight Global' },
+  { name: 'Qatar Airways Oryx Audio', category: 'Regional & Partner Stores', region: 'In-Flight Global' },
+  { name: 'Delta Studio Audio', category: 'Regional & Partner Stores', region: 'In-Flight Global' },
+  { name: 'British Airways High Life', category: 'Regional & Partner Stores', region: 'In-Flight Global' },
+];
+
+export const ALL_STORE_NAMES: string[] = STORE_CATALOG.map((s) => s.name);

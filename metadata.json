@@ -1,0 +1,6 @@
+{
+  "name": "PBONEFL DISTRIBUTION",
+  "description": "Multi-artist digital music distribution platform for global DSP delivery, streaming analytics, royalty management, and release moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
